@@ -70,3 +70,8 @@ Les documents et images du dossier original sont conservés séparément dans `a
 
 - [SSIM et métriques scikit-image](https://scikit-image.org/docs/stable/api/skimage.metrics.html)
 - [Tests d’interface Streamlit](https://docs.streamlit.io/develop/concepts/app-testing/get-started)
+
+
+## Contributions
+
+Pour signaler un problème ou proposer une amélioration, consulter le [guide de contribution](CONTRIBUTING.md), qui détaille les vérifications propres à ce projet.
