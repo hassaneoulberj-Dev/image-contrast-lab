@@ -37,6 +37,14 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m streamlit run Application.py
 ```
 
+Sous Linux ou macOS :
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+.venv/bin/streamlit run Application.py
+```
+
 Ouvrir l’adresse locale indiquée dans le terminal, généralement http://localhost:8501. Aucune base de données ni connexion administrateur n’est nécessaire.
 
 ## Interprétation des mesures
@@ -52,7 +60,7 @@ Projet pédagogique, sans validation clinique. Les formats DICOM et les images 1
 ```text
 Application.py        Interface Streamlit
 src/processing.py     Traitements, métriques et exports
-tests/                Vérifications des calculs et des exports
+tests/                Vérifications des calculs, des exports et de l’interface
 screenshots/          Figures synthétiques visibles sur GitHub
 requirements.txt      Dépendances
 VALIDATION.md         Vérifications et limites
@@ -65,6 +73,8 @@ Les documents et images du dossier original sont conservés séparément dans `a
 ```powershell
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
+
+Les tests couvrent les calculs, les exports et un parcours de l’interface avec Streamlit AppTest. Ils sont exécutés automatiquement par GitHub Actions (Python 3.11 et 3.12) à chaque push.
 
 ## Références techniques
 
